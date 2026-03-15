@@ -131,7 +131,7 @@ def handle_command(line: str, index: InMemoryIndex) -> bool:
         value = index.get(key)
 
         if value is None:
-            print("NULL", flush=True)
+            print("", flush=True)
         else:
             print(value, flush=True)
         return True
